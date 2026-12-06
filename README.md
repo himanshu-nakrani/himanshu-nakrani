@@ -37,9 +37,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/contributions-dark.svg?v=2026-12-06">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/contributions-light.svg?v=2026-12-06">
-    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/contributions-light.svg?v=2026-12-06" width="880" alt="A 52-week bar chart of GitHub contributions from December 2025 to December 2026: twelve silent weeks, an annotated ignition point in mid-March 2026, then a steep ramp peaking at 354 contributions in the week of June 28, a second surge of 232 in the week of November 29, and the week of December 6 still open at 65.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/2026-12-06/contributions-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/2026-12-06/contributions-light.svg">
+    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/2026-12-06/contributions-light.svg" width="880" alt="A 52-week bar chart of GitHub contributions from December 2025 to December 2026: twelve silent weeks, an annotated ignition point in mid-March 2026, then a steep ramp peaking at 354 contributions in the week of June 28, a second surge of 232 in the week of November 29, and the week of December 6 still open at 65.">
   </picture>
 </p>
 
@@ -49,9 +49,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/languages-dark.svg?v=2026-12-06">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/languages-light.svg?v=2026-12-06">
-    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/languages-light.svg?v=2026-12-06" width="880" alt="A single horizontal stacked bar of code bytes by language across 70 source repositories: TypeScript 39.5%, Jupyter Notebook 35.3% (flagged as byte-inflated by embedded cell outputs), Python 11.5%, HTML 5.0%, then a tail of JavaScript, CSS, MDX, and other.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/2026-12-06/languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/2026-12-06/languages-light.svg">
+    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/2026-12-06/languages-light.svg" width="880" alt="A single horizontal stacked bar of code bytes by language across 70 source repositories: TypeScript 39.5%, Jupyter Notebook 35.3% (flagged as byte-inflated by embedded cell outputs), Python 11.5%, HTML 5.0%, then a tail of JavaScript, CSS, MDX, and other.">
   </picture>
 </p>
 
@@ -62,9 +62,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/commit-hours-dark.svg?v=2026-12-06">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/commit-hours-light.svg?v=2026-12-06">
-    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/commit-hours-light.svg?v=2026-12-06" width="880" alt="A 24-bar histogram of commit times in IST plotted noon to noon: bars climb through the evening into a night block holding 58% of commits between 22:00 and 05:00, peaking at 219 commits at 02:00, then collapse into a morning trough — 51 commits across 06:00 to 11:00. A small weekday strip beneath shows Sunday highest at 423 commits; 40% of commits land on weekends.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/2026-12-06/commit-hours-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/2026-12-06/commit-hours-light.svg">
+    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/2026-12-06/commit-hours-light.svg" width="880" alt="A 24-bar histogram of commit times in IST plotted noon to noon: bars climb through the evening into a night block holding 58% of commits between 22:00 and 05:00, peaking at 219 commits at 02:00, then collapse into a morning trough — 51 commits across 06:00 to 11:00. A small weekday strip beneath shows Sunday highest at 423 commits; 40% of commits land on weekends.">
   </picture>
 </p>
 
