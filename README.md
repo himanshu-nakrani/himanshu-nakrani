@@ -14,7 +14,7 @@
 
 **AI/ML engineer. I build LLM systems end to end — from tokenizer to trained weights to the product on top.**
 
-[65 public repositories](https://github.com/himanshu-nakrani?tab=repositories) · 110 stars across public repos · [22 followers](https://github.com/himanshu-nakrani?tab=followers) · snapshot: October 23, 2026
+[68 public repositories](https://github.com/himanshu-nakrani?tab=repositories) · 110 stars across public repos · [22 followers](https://github.com/himanshu-nakrani?tab=followers) · snapshot: December 6, 2026
 
 ## Selected work
 
@@ -37,44 +37,44 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/contributions-dark.svg?v=2026-10-23">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/contributions-light.svg?v=2026-10-23">
-    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/contributions-light.svg?v=2026-10-23" width="880" alt="A weekly bar chart of GitHub contributions from October 2025 to October 2026: 3,588 contributions, peaking at 354 in the week of June 28. The open week of October 18 has 165 contributions through October 23.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/contributions-dark.svg?v=2026-12-06">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/contributions-light.svg?v=2026-12-06">
+    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/contributions-light.svg?v=2026-12-06" width="880" alt="A 52-week bar chart of GitHub contributions from December 2025 to December 2026: twelve silent weeks, an annotated ignition point in mid-March 2026, then a steep ramp peaking at 354 contributions in the week of June 28, a second surge of 232 in the week of November 29, and the week of December 6 still open at 65.">
   </picture>
 </p>
 
 <p align="center">
-  <sub><samp>fig. 2</samp> — weekly contributions, oct 23 ’25 → oct 23 ’26 (partial edge weeks) · n = 3,588 as of oct 23, 2026 · peak week: 354 (jun 28) · current week: 165 (oct 18, still open)</sub>
+  <sub><samp>fig. 2</samp> — a year in weekly contributions, dec ’25 → dec ’26: twelve silent weeks (8 contributions in all, one week in early march), then the ramp that shipped <a href="https://github.com/himanshu-nakrani/TinyMathReason-1B"><samp>TinyMathReason-1B</samp></a>, <a href="https://github.com/himanshu-nakrani/TensorDojo"><samp>TensorDojo</samp></a>, and <a href="https://github.com/himanshu-nakrani/sourceful"><samp>sourceful</samp></a> · n = 4,186 as of dec 6, 2026, the week of dec 6 still open</sub>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/languages-dark.svg?v=2026-10-23">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/languages-light.svg?v=2026-10-23">
-    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/languages-light.svg?v=2026-10-23" width="880" alt="A single horizontal stacked bar of code bytes by language across 61 public source repositories: TypeScript 41.8%, Jupyter Notebook 32.9% (flagged as byte-inflated by embedded cell outputs), Python 10.9%, HTML 5.7%, then a tail of JavaScript, MDX, CSS, and other.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/languages-dark.svg?v=2026-12-06">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/languages-light.svg?v=2026-12-06">
+    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/languages-light.svg?v=2026-12-06" width="880" alt="A single horizontal stacked bar of code bytes by language across 70 source repositories: TypeScript 39.5%, Jupyter Notebook 35.3% (flagged as byte-inflated by embedded cell outputs), Python 11.5%, HTML 5.0%, then a tail of JavaScript, CSS, MDX, and other.">
   </picture>
 </p>
 
 <p align="center">
-  <sub><samp>fig. 3</samp> — what the code is made of: bytes by language, 61 public source repos, forks excluded — the day-to-day stack is typescript (<a href="https://github.com/himanshu-nakrani/TensorDojo"><samp>TensorDojo</samp></a>, <a href="https://github.com/himanshu-nakrani/aegis"><samp>aegis</samp></a>) and python (<a href="https://github.com/himanshu-nakrani/TinyMathReason-1B"><samp>TinyMathReason-1B</samp></a>, <a href="https://github.com/himanshu-nakrani/sourceful"><samp>sourceful</samp></a>) · as of oct 23, 2026</sub><br>
+  <sub><samp>fig. 3</samp> — what the code is made of: bytes by language, 70 source repos, forks excluded — the day-to-day stack is typescript (<a href="https://github.com/himanshu-nakrani/TensorDojo"><samp>TensorDojo</samp></a>, <a href="https://github.com/himanshu-nakrani/aegis"><samp>aegis</samp></a>) and python (<a href="https://github.com/himanshu-nakrani/TinyMathReason-1B"><samp>TinyMathReason-1B</samp></a>, <a href="https://github.com/himanshu-nakrani/sourceful"><samp>sourceful</samp></a>) · as of dec 6, 2026</sub><br>
   <sub><samp>†</samp> read jupyter’s share with care: <samp>.ipynb</samp> files embed cell outputs alongside code, so bytes overstate what was written</sub>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/commit-hours-dark.svg?v=2026-10-23">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/commit-hours-light.svg?v=2026-10-23">
-    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/commit-hours-light.svg?v=2026-10-23" width="880" alt="A 24-bar histogram of authored commit times in IST plotted noon to noon: 60% of commits fall between 22:00 and 05:59, peaking at 241 commits at 02:00, with 72 commits across 06:00 to 11:59. A small weekday strip beneath shows Sunday highest at 460 commits; 37% of commits land on weekends.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/commit-hours-dark.svg?v=2026-12-06">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/commit-hours-light.svg?v=2026-12-06">
+    <img src="https://raw.githubusercontent.com/himanshu-nakrani/himanshu-nakrani/main/assets/commit-hours-light.svg?v=2026-12-06" width="880" alt="A 24-bar histogram of commit times in IST plotted noon to noon: bars climb through the evening into a night block holding 58% of commits between 22:00 and 05:00, peaking at 219 commits at 02:00, then collapse into a morning trough — 51 commits across 06:00 to 11:00. A small weekday strip beneath shows Sunday highest at 423 commits; 40% of commits land on weekends.">
   </picture>
 </p>
 
 <p align="center">
-  <sub><samp>fig. 4</samp> — when the work happens: authored commits by hour, ist (utc+5:30), plotted noon → noon · n = 2,261 · 39 public source repos · oct 24, 2025 → oct 23, 2026 — 60% of commits land between 22:00 and 05:59 and peak at 02:00; weekends carry 37%, sundays most of all</sub>
+  <sub><samp>fig. 4</samp> — when the work happens: commits by hour, ist (utc+5:30), plotted noon → noon · n = 2,004 · 50 repos · dec ’25 → dec ’26 — 58% of commits land between 22:00 and 05:00 and peak at 02:00; the day job keeps 09:00–19:00 at 36%; weekends carry 40%, sundays most of all — the ramp in <samp>fig. 2</samp> was built at night</sub>
 </p>
 
 <p align="center">
-  <sub>activity figures are self-contained svg, light &amp; dark, plotted from public GitHub data · refreshed oct 23, 2026</sub><br>
-  <sub>fig. 2 follows the GitHub contribution calendar; fig. 4 counts authored commits on default branches of public, non-fork repos — the totals measure different things</sub>
+  <sub>all figures are hand-written svg, light &amp; dark, plotted from primary sources — no generators · refreshed dec 6, 2026</sub><br>
+  <sub>fig. 2 follows the GitHub contribution calendar; fig. 4 counts authored, non-merge commits — the totals measure different things</sub>
 </p>
 
 ---
