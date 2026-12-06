@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-labelledby="t4">
+  <title id="t4">A 24-bar histogram of commit times in IST, plotted noon to noon: bars climb through the evening into a night block holding 57 percent of commits between 22:00 and 05:00, peaking at 256 commits at 02:00, then collapse into a morning trough of 62 commits across 06:00 to 11:00. A small weekday strip beneath shows Sunday highest at 543 commits; 43 percent of commits land on weekends.</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .txt { fill: #95a0ac; }
+    .ink { stroke: #8b949e; }
+    .stubs rect { fill: #7d97ee; fill-opacity: 0.35; }
+    .bar {
+      stroke: #7d97ee; stroke-width: 21; stroke-linecap: butt;
+      animation: rise 0.55s cubic-bezier(0.2,0.6,0.25,1) forwards;
+    }
+    .dbar {
+      stroke: #7d97ee; stroke-width: 16; stroke-linecap: butt;
+      animation: rise 0.55s cubic-bezier(0.2,0.6,0.25,1) forwards;
+    }
+    .fade { opacity: 0; animation: fadein 0.7s cubic-bezier(0.33,0,0.2,1) forwards; }
+    .dotf { fill: #d29922; }
+    .ring { stroke: #d29922; fill: none; }
+    .d0 { animation-delay: 0.05s; }
+    .ds { animation-delay: 0.35s; }
+    .dc { animation-delay: 2.45s; }
+    .dn { animation-delay: 2.7s;  }
+    .dt { animation-delay: 2.95s; }
+    .dp { animation-delay: 3.3s;  }
+    .dw { animation-delay: 3.55s; }
+    .dl { animation-delay: 3.7s;  }
+    @keyframes rise   { to { stroke-dashoffset: 0; } }
+    @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .bar, .dbar { animation: none; stroke-dashoffset: 0; }
+      .fade { animation: none; opacity: 1; }
+      .ring { display: none; }
+    }
+  </style>
+
+  <!-- frame: gridlines, axes, ticks, tick labels -->
+  <g class="fade d0">
+    <g class="ink" stroke-width="0.75" opacity="0.22">
+      <line x1="56.5" y1="106.5" x2="824" y2="106.5"/>
+      <line x1="56.5" y1="137.5" x2="824" y2="137.5"/>
+      <line x1="56.5" y1="169.5" x2="824" y2="169.5"/>
+    </g>
+    <g class="ink" stroke-width="1" opacity="0.8">
+      <line x1="56.5" y1="36" x2="56.5" y2="200.5"/>
+      <line x1="56.5" y1="200.5" x2="824" y2="200.5"/>
+      <line x1="63.5" y1="296.5" x2="234" y2="296.5"/>
+    </g>
+    <g class="ink" stroke-width="1" opacity="0.8">
+      <line x1="51" y1="106.5" x2="56.5" y2="106.5"/>
+      <line x1="51" y1="137.5" x2="56.5" y2="137.5"/>
+      <line x1="51" y1="169.5" x2="56.5" y2="169.5"/>
+      <line x1="80" y1="200.5" x2="80" y2="206"/>
+      <line x1="174.50" y1="200.5" x2="174.50" y2="206"/>
+      <line x1="269" y1="200.5" x2="269" y2="206"/>
+      <line x1="363.50" y1="200.5" x2="363.50" y2="206"/>
+      <line x1="458" y1="200.5" x2="458" y2="206"/>
+      <line x1="552.50" y1="200.5" x2="552.50" y2="206"/>
+      <line x1="647" y1="200.5" x2="647" y2="206"/>
+      <line x1="741.50" y1="200.5" x2="741.50" y2="206"/>
+    </g>
+    <g class="txt" font-size="9" opacity="0.75" text-anchor="end">
+      <text x="47" y="109.5">150</text>
+      <text x="47" y="140.5">100</text>
+      <text x="47" y="172.5">50</text>
+      <text x="47" y="203.5">0</text>
+    </g>
+    <g class="txt" font-size="9.5" opacity="0.75" text-anchor="middle">
+      <text x="80" y="219">noon</text>
+      <text x="174.50" y="219">15:00</text>
+      <text x="269" y="219">18:00</text>
+      <text x="363.50" y="219">21:00</text>
+      <text x="458" y="219">midnight</text>
+      <text x="552.50" y="219">03:00</text>
+      <text x="647" y="219">06:00</text>
+      <text x="741.50" y="219">09:00</text>
+    </g>
+    <text class="txt" x="52" y="24" font-size="11" letter-spacing="1.5">commits by hour &#183; ist (utc+5:30)</text>
+    <text class="txt" x="824" y="24" font-size="9" letter-spacing="1" text-anchor="end" opacity="0.65">n = 2,272 &#183; 56 repos &#183; dec &#8217;25 &#8594; dec &#8217;26</text>
+    <text class="txt" x="52" y="256" font-size="10" letter-spacing="1.5" opacity="0.8">by day</text>
+    <g class="txt" font-size="9" opacity="0.7" text-anchor="middle">
+      <text x="76" y="310">mon</text>
+      <text x="100" y="310">tue</text>
+      <text x="124" y="310">wed</text>
+      <text x="148" y="310">thu</text>
+      <text x="172" y="310">fri</text>
+      <text x="196" y="310">sat</text>
+      <text x="220" y="310">sun</text>
+    </g>
+  </g>
+
+  <!-- trough mornings: faint stubs for the empty hours, in the manner of fig. 2's silent weeks -->
+  <g class="stubs fade ds">
+    <rect x="668" y="199.5" width="21" height="1"/>
+    <rect x="699.5" y="199.5" width="21" height="1"/>
+  </g>
+
+  <!-- the series: 24 hours, noon to noon, rising left to right (0.63px per commit) -->
+  <g>
+    <line class="bar" style="animation-delay:0.50s" x1="80" y1="200.5" x2="80" y2="177.19" stroke-dasharray="23.31" stroke-dashoffset="23.31"/>
+    <line class="bar" style="animation-delay:0.57s" x1="111.5" y1="200.5" x2="111.5" y2="173.41" stroke-dasharray="27.09" stroke-dashoffset="27.09"/>
+    <line class="bar" style="animation-delay:0.64s" x1="143" y1="200.5" x2="143" y2="158.92" stroke-dasharray="41.58" stroke-dashoffset="41.58"/>
+    <line class="bar" style="animation-delay:0.71s" x1="174.5" y1="200.5" x2="174.5" y2="131.83" stroke-dasharray="68.67" stroke-dashoffset="68.67"/>
+    <line class="bar" style="animation-delay:0.78s" x1="206" y1="200.5" x2="206" y2="54.97" stroke-dasharray="145.53" stroke-dashoffset="145.53"/>
+    <line class="bar" style="animation-delay:0.85s" x1="237.5" y1="200.5" x2="237.5" y2="121.12" stroke-dasharray="79.38" stroke-dashoffset="79.38"/>
+    <line class="bar" style="animation-delay:0.92s" x1="269" y1="200.5" x2="269" y2="126.16" stroke-dasharray="74.34" stroke-dashoffset="74.34"/>
+    <line class="bar" style="animation-delay:0.99s" x1="300.5" y1="200.5" x2="300.5" y2="158.92" stroke-dasharray="41.58" stroke-dashoffset="41.58"/>
+    <line class="bar" style="animation-delay:1.06s" x1="332" y1="200.5" x2="332" y2="164.59" stroke-dasharray="35.91" stroke-dashoffset="35.91"/>
+    <line class="bar" style="animation-delay:1.13s" x1="363.5" y1="200.5" x2="363.5" y2="164.59" stroke-dasharray="35.91" stroke-dashoffset="35.91"/>
+    <line class="bar" style="animation-delay:1.20s" x1="395" y1="200.5" x2="395" y2="134.35" stroke-dasharray="66.15" stroke-dashoffset="66.15"/>
+    <line class="bar" style="animation-delay:1.27s" x1="426.5" y1="200.5" x2="426.5" y2="98.44" stroke-dasharray="102.06" stroke-dashoffset="102.06"/>
+    <line class="bar" style="animation-delay:1.34s" x1="458" y1="200.5" x2="458" y2="102.85" stroke-dasharray="97.65" stroke-dashoffset="97.65"/>
+    <line class="bar" style="animation-delay:1.41s" x1="489.5" y1="200.5" x2="489.5" y2="51.82" stroke-dasharray="148.68" stroke-dashoffset="148.68"/>
+    <line class="bar" style="animation-delay:1.48s" x1="521" y1="200.5" x2="521" y2="39.22" stroke-dasharray="161.28" stroke-dashoffset="161.28"/>
+    <line class="bar" style="animation-delay:1.55s" x1="552.5" y1="200.5" x2="552.5" y2="67.57" stroke-dasharray="132.93" stroke-dashoffset="132.93"/>
+    <line class="bar" style="animation-delay:1.62s" x1="584" y1="200.5" x2="584" y2="128.68" stroke-dasharray="71.82" stroke-dashoffset="71.82"/>
+    <line class="bar" style="animation-delay:1.69s" x1="615.5" y1="200.5" x2="615.5" y2="162.07" stroke-dasharray="38.43" stroke-dashoffset="38.43"/>
+    <line class="bar" style="animation-delay:1.76s" x1="647" y1="200.5" x2="647" y2="193.57" stroke-dasharray="6.93" stroke-dashoffset="6.93"/>
+    <line class="bar" style="animation-delay:1.83s" x1="678.5" y1="200.5" x2="678.5" y2="199.87" stroke-dasharray="0.63" stroke-dashoffset="0.63"/>
+    <line class="bar" style="animation-delay:1.90s" x1="710" y1="200.5" x2="710" y2="199.87" stroke-dasharray="0.63" stroke-dashoffset="0.63"/>
+    <line class="bar" style="animation-delay:1.97s" x1="741.5" y1="200.5" x2="741.5" y2="192.31" stroke-dasharray="8.19" stroke-dashoffset="8.19"/>
+    <line class="bar" style="animation-delay:2.04s" x1="773" y1="200.5" x2="773" y2="195.46" stroke-dasharray="5.04" stroke-dashoffset="5.04"/>
+    <line class="bar" style="animation-delay:2.11s" x1="804.5" y1="200.5" x2="804.5" y2="182.86" stroke-dasharray="17.64" stroke-dashoffset="17.64"/>
+  </g>
+
+  <!-- region annotations, in the manner of fig. 1's stage markers -->
+  <text class="txt fade dc" x="143" y="44" font-size="11" letter-spacing="1.5" text-anchor="middle" opacity="0.9">the evening climb</text>
+  <g class="fade dn">
+    <line class="ink" x1="379.25" y1="48" x2="379.25" y2="200.5" stroke-width="0.75" stroke-dasharray="3 4" opacity="0.5"/>
+    <text class="txt" x="373.25" y="72" font-size="11" letter-spacing="2" text-anchor="end" opacity="0.9">the night shift</text>
+    <text class="txt" x="373.25" y="85" font-size="9" letter-spacing="1.5" text-anchor="end" opacity="0.65">57% of commits</text>
+    <text class="txt" x="373.25" y="98" font-size="9" letter-spacing="1.5" text-anchor="end" opacity="0.65">22:00 &#8594; 05:00</text>
+  </g>
+  <g class="fade dt">
+    <line class="ink" x1="631.25" y1="48" x2="631.25" y2="200.5" stroke-width="0.75" stroke-dasharray="3 4" opacity="0.5"/>
+    <text class="txt" x="637.25" y="58" font-size="11" letter-spacing="2" opacity="0.9">the trough</text>
+    <text class="txt" x="637.25" y="71" font-size="9" letter-spacing="1.5" opacity="0.65">06:00 &#8594; 11:00 &#183; 62 commits</text>
+  </g>
+
+  <!-- peak point + annotation -->
+  <circle class="dotf fade dp" cx="521" cy="39.22" r="3.2"/>
+  <circle class="ring" cx="521" cy="39.22" r="3.5" stroke-width="1" opacity="0">
+    <animate attributeName="r" values="3.5;12" keyTimes="0;1" dur="2s" begin="3.5s" repeatCount="1" calcMode="spline" keySplines="0.25 0 0.4 1"/>
+    <animate attributeName="opacity" values="0.55;0" keyTimes="0;1" dur="2s" begin="3.5s" repeatCount="1" calcMode="spline" keySplines="0.25 0 0.4 1"/>
+  </circle>
+  <g class="fade dl">
+    <line class="ink" x1="515" y1="39.22" x2="507" y2="39.22" stroke-width="0.75" opacity="0.6"/>
+    <text class="txt" x="503" y="31.22" font-size="11.5" text-anchor="end">peak &#183; 02:00</text>
+    <text class="txt" x="503" y="44.22" font-size="10.5" text-anchor="end" opacity="0.75">256 commits</text>
+  </g>
+
+  <!-- day-of-week strip: mon to sun, scaled so sunday keeps its mark -->
+  <g>
+    <line class="dbar" style="animation-delay:2.35s" x1="76" y1="296.5" x2="76" y2="274.66" stroke-dasharray="21.84" stroke-dashoffset="21.84"/>
+    <line class="dbar" style="animation-delay:2.44s" x1="100" y1="296.5" x2="100" y2="274.99" stroke-dasharray="21.51" stroke-dashoffset="21.51"/>
+    <line class="dbar" style="animation-delay:2.53s" x1="124" y1="296.5" x2="124" y2="272.13" stroke-dasharray="24.37" stroke-dashoffset="24.37"/>
+    <line class="dbar" style="animation-delay:2.62s" x1="148" y1="296.5" x2="148" y2="281.04" stroke-dasharray="15.46" stroke-dashoffset="15.46"/>
+    <line class="dbar" style="animation-delay:2.71s" x1="172" y1="296.5" x2="172" y2="272.86" stroke-dasharray="23.64" stroke-dashoffset="23.64"/>
+    <line class="dbar" style="animation-delay:2.80s" x1="196" y1="296.5" x2="196" y2="261.9" stroke-dasharray="34.60" stroke-dashoffset="34.60"/>
+    <line class="dbar" style="animation-delay:2.89s" x1="220" y1="296.5" x2="220" y2="252.09" stroke-dasharray="44.41" stroke-dashoffset="44.41"/>
+  </g>
+
+  <!-- sunday annotation -->
+  <g class="fade dw">
+    <line class="ink" x1="231" y1="252.09" x2="239" y2="252.09" stroke-width="0.75" opacity="0.6"/>
+    <text class="txt" x="243" y="255.89" font-size="10.5">sundays &#183; 543</text>
+    <text class="txt" x="243" y="269.88" font-size="9.5" opacity="0.75">43% of commits land on weekends</text>
+  </g>
+</svg>
